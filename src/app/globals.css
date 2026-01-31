@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mf-teal: #005f75;
+  --mf-teal-dark: #00556e;
+  --mf-cyan: #38c6f4;
+  --mf-cyan-light: #30c7f4;
+  --mf-red: #dc2309;
+  --mf-red-light: #ff4f37;
+  --mf-gold: #f2d100;
+  --mf-dark: #121212;
+  --mf-gray: #1a1a1a;
+  --mf-light-gray: #2f2f2f;
+  --mf-bg-light: #f9f9f9;
+  --text-primary: #FFFFFF;
+  --text-secondary: #AAAAAA;
+  --text-dark: #2f2f2f;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--imdb-black);
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .text-mf-teal {
+    color: var(--mf-teal);
+  }
+
+  .text-mf-cyan {
+    color: var(--mf-cyan);
+  }
+
+  .bg-mf-teal {
+    background-color: var(--mf-teal);
+  }
+
+  .bg-mf-cyan {
+    background-color: var(--mf-cyan);
+  }
+
+  .bg-mf-dark {
+    background-color: var(--mf-dark);
+  }
+
+  .bg-mf-gray {
+    background-color: var(--mf-gray);
+  }
+
+  .border-mf-teal {
+    border-color: var(--mf-teal);
+  }
+
+  .border-mf-cyan {
+    border-color: var(--mf-cyan);
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--mf-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--mf-light-gray);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--mf-cyan);
+}
+
+/* Selection */
+::selection {
+  background: var(--mf-cyan);
+  color: var(--mf-dark);
+}
